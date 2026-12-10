@@ -32,7 +32,7 @@ A published article on how attackers quietly hijack your computing power to mine
 
 ## 🧪 Hands-on lab work
 
-- 🛡️ **Wazuh SIEM lab:** Wazuh 4.14 on Ubuntu Server in VirtualBox, with NAT, bridged and host-only networking. Worked around a captive-portal network that blocked package downloads inside the VM. → [wazuh-home-lab](REPO-URL)
+- 🛡️ **Wazuh SIEM lab:** Wazuh 4.14 on Ubuntu Server in VirtualBox, with NAT, bridged and host-only networking. Worked around a captive-portal network that blocked package downloads inside the VM. → [wazuh-home-lab]
 - 🖥️ **Sysmon on Windows:** installation, configuration and troubleshooting notes. → [SOC daily updates](https://github.com/jecinth011/SOC-daily_updates)
 - 🎣 **Phishing simulation:** completed Mastercard's cybersecurity job simulation (Forage, Dec 2026). Designed a phishing email simulation, read the results, and recommended training for the highest-risk teams.
 
