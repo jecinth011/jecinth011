@@ -71,7 +71,7 @@ Director of Events at AWS Cloud Club NEC · Treasurer at COESS · Hult Prize NEC
 
 <div align="center">
 
-📍 Nepal &nbsp;·&nbsp; 🎓 Computer Engineering, Pokhara University (results pending) &nbsp;·&nbsp; 🔎 Open to SOC / security analyst internships and entry-level roles
+📍 Nepal &nbsp;·&nbsp; 🎓 Computer Engineering, Pokhara University  &nbsp;·&nbsp; 🔎 Open to SOC / security analyst internships and entry-level roles
 
 *Learning in public, one log entry at a time.*
 
