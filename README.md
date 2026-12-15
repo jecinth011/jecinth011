@@ -44,8 +44,8 @@ A 15-module, 3-month programme covering the daily work of a SOC analyst. I'm doc
 
 | Status | Modules |
 |---|---|
-| ✅ **Done (7 of 15)** | 1 Cybersecurity foundations · 2 Networking · 3 Linux · 4 Security operations · 5 SIEM detection & monitoring (Wazuh) · 6 Alert triage & investigation · 8 Threat intelligence |
-| 🟡 **In progress** | 7 Logs & data sources (Windows Event Logs, Sysmon) |
+| ✅ **Done (7 of 15)** | 1 Cybersecurity foundations · 2 Networking · 3 Linux · 4 Security operations · 5 SIEM detection & monitoring (Wazuh) · 6 Alert triage & investigation · 8 Threat intelligence .  7 Windows logging and sysmon   |
+| 🟡 **In progress** 11 Windows & endpoint analysis  |
 | ⏭️ **Next** | 9 Phishing analysis · 10 Malware fundamentals · 11 Windows & endpoint analysis · 12 Authentication & attack detection · 13 Incident response · 14 Investigation & forensics basics · 15 Ticketing & reporting (MITRE ATT&CK) |
 
 My Sysmon notes in the lab sit alongside Module 7.
